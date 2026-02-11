@@ -1,0 +1,14 @@
+server.port: 8080
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://devncodi.com:27092/greenStay?characterEncoding=UTF-8&serverTimezone=Asia/Seoul
+    username: root
+    password: GPGUgCR2AICP
+  jpa.show-sql: true
+  thymeleaf.cache: false
+  devtools:
+    livereload.enabled: true
+    restart.enabled: true
+
